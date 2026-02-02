@@ -55,6 +55,10 @@ function Contact() {
         <div className="contact_wrapper">
           <h1>Contact Me</h1>
           <p>Got a project waiting to be realized? Let's collaborate and make it happen!</p>
+          <div style={{marginBottom: '20px'}}>
+            <p><strong>Email:</strong> <a href="mailto:pelayo208@proton.me">pelayo208@proton.me</a></p>
+            <p><strong>Location:</strong> Porto, Portugal</p>
+          </div>
           <Box
             ref={form}
             component="form"

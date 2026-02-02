@@ -10,7 +10,7 @@ function Footer() {
         <a href="https://github.com/gustavopelayo" target="_blank" rel="noreferrer"><GitHubIcon/></a>
         <a href="https://www.linkedin.com/in/gustavo-pelayo/" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
       </div>
-      <p>A portfolio designed & built by <a href="https://github.com/yujisatojr/react-portfolio-template" target="_blank" rel="noreferrer">Yuji Sato</a> with 💜</p>
+      <p>© 2026 Gustavo Pelayo - Software Engineer</p>
     </footer>
   );
 }

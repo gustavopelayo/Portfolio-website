@@ -1,0 +1,201 @@
+.about-me-container {
+  min-height: 100vh;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+
+  .about-content {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    h1 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 2rem;
+      background: linear-gradient(45deg, #ffffff, #e0e0ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .interests-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 2rem;
+      margin-bottom: 3rem;
+
+      .interest-card {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border-radius: 15px;
+        padding: 2rem;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+        &:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        h3 {
+          font-size: 1.5rem;
+          margin-bottom: 1rem;
+          color: #e0e0ff;
+        }
+
+        p {
+          line-height: 1.7;
+          margin-bottom: 1rem;
+          opacity: 0.9;
+        }
+
+        .professional-connection {
+          background: rgba(255, 255, 255, 0.1);
+          padding: 1rem;
+          border-radius: 10px;
+          margin-top: 1rem;
+          font-style: italic;
+          border-left: 3px solid #4caf50;
+          opacity: 0.8;
+        }
+      }
+    }
+
+    .advocacy-section {
+      margin-top: 3rem;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 2.5rem;
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+
+      h2 {
+        text-align: center;
+        font-size: 2.2rem;
+        margin-bottom: 2rem;
+        background: linear-gradient(45deg, #4caf50, #8bc34a);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      .advocacy-content {
+        .advocacy-item {
+          background: rgba(255, 255, 255, 0.08);
+          padding: 2rem;
+          border-radius: 15px;
+          margin-bottom: 2rem;
+          border-left: 4px solid #4caf50;
+          position: relative;
+          transition: transform 0.3s ease;
+
+          &:hover {
+            transform: translateX(10px);
+          }
+
+          &:last-child {
+            margin-bottom: 0;
+          }
+
+          h4 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: #e0ffe0;
+          }
+
+          p {
+            line-height: 1.7;
+            margin-bottom: 1rem;
+            opacity: 0.9;
+          }
+
+          .date-range {
+            display: inline-block;
+            background: rgba(76, 175, 80, 0.3);
+            color: #e0ffe0;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+          }
+
+          .impact {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1rem;
+            border-radius: 10px;
+            margin-top: 1rem;
+            border-left: 3px solid #8bc34a;
+            font-weight: 500;
+            opacity: 0.9;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .about-me-container {
+    padding: 40px 15px;
+
+    .about-content {
+      h1 {
+        font-size: 2rem;
+      }
+
+      .interests-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+
+        .interest-card {
+          padding: 1.5rem;
+        }
+      }
+
+      .advocacy-section {
+        padding: 1.5rem;
+
+        h2 {
+          font-size: 1.8rem;
+        }
+
+        .advocacy-content .advocacy-item {
+          padding: 1.5rem;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .about-me-container {
+    .about-content {
+      h1 {
+        font-size: 1.7rem;
+      }
+
+      .interests-grid .interest-card {
+        padding: 1.2rem;
+
+        h3 {
+          font-size: 1.3rem;
+        }
+      }
+
+      .advocacy-section {
+        padding: 1.2rem;
+
+        h2 {
+          font-size: 1.5rem;
+        }
+
+        .advocacy-content .advocacy-item {
+          padding: 1.2rem;
+
+          h4 {
+            font-size: 1.2rem;
+          }
+        }
+      }
+    }
+  }
+}
