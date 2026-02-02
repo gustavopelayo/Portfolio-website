@@ -1,0 +1,40 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="automationGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#automationGradient)"/>
+  
+  <!-- Gear icons -->
+  <g transform="translate(120,120)">
+    <circle cx="0" cy="0" r="25" fill="white" opacity="0.9"/>
+    <polygon points="-8,-20 8,-20 12,-12 8,20 -8,20 -12,-12" fill="#667eea"/>
+    <circle cx="0" cy="0" r="12" fill="white"/>
+  </g>
+  
+  <g transform="translate(280,120) scale(0.8)">
+    <circle cx="0" cy="0" r="25" fill="white" opacity="0.9"/>
+    <polygon points="-8,-20 8,-20 12,-12 8,20 -8,20 -12,-12" fill="#764ba2"/>
+    <circle cx="0" cy="0" r="12" fill="white"/>
+  </g>
+  
+  <!-- Connecting arrows -->
+  <path d="M 160 120 Q 200 100 240 120" stroke="white" stroke-width="3" fill="none" opacity="0.8"/>
+  <polygon points="235,115 245,120 235,125" fill="white" opacity="0.8"/>
+  
+  <!-- Process boxes -->
+  <rect x="80" y="180" width="70" height="30" fill="white" rx="4" opacity="0.9"/>
+  <text x="115" y="200" font-family="Arial, sans-serif" font-size="12" fill="#333" text-anchor="middle">Input</text>
+  
+  <rect x="250" y="180" width="70" height="30" fill="white" rx="4" opacity="0.9"/>
+  <text x="285" y="200" font-family="Arial, sans-serif" font-size="12" fill="#333" text-anchor="middle">Output</text>
+  
+  <!-- Flow arrows -->
+  <path d="M 150 195 L 250 195" stroke="white" stroke-width="2" opacity="0.7"/>
+  <polygon points="245,190 255,195 245,200" fill="white" opacity="0.7"/>
+  
+  <text x="200" y="270" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="white" text-anchor="middle">Automation Tools</text>
+  <text x="200" y="290" font-family="Arial, sans-serif" font-size="14" fill="white" text-anchor="middle" opacity="0.8">Process Optimization &amp; Scripts</text>
+</svg>

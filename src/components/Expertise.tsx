@@ -6,39 +6,41 @@ import Chip from '@mui/material/Chip';
 import '../assets/styles/Expertise.scss';
 
 const labelsFirst = [
-    "React",
-    "TypeScript",
-    "JavaScript",
-    "HTML5",
-    "CSS3",
-    "SASS",
-    "Flask",
     "Python",
-    "SQL",
-    "PostgreSQL",
-    "Postman"
+    "PHP",
+    "Java",
+    "JavaScript",
+    "Django",
+    "Flask",
+    "FastAPI",
+    "Symfony",
+    "NodeJs",
+    "HTML",
+    "CSS"
 ];
 
 const labelsSecond = [
-    "Git",
-    "GitHub Actions",
+    "MySQL",
+    "PostgreSQL",
+    "NoSQL",
     "Docker",
     "AWS",
-    "Azure",
-    "Linux",
-    "Snowflake",
-    "Pandas",
-    "Selenium",
+    "RabbitMQ",
+    "VueJs",
+    "GitLab CI/CD",
+    "Unix"
 ];
 
 const labelsThird = [
-    "OpenAI",
-    "Groq",
-    "LangChain",
-    "Qdrant",
-    "Hugging Face",
-    "LlamaIndex",
-    "Streamlit",
+    "Pandas",
+    "NumPy",
+    "Plotly",
+    "TensorFlow",
+    "Scikit-learn",
+    "Agile",
+    "CI/CD",
+    "Systems Design",
+    "Testing"
 ];
 
 function Expertise() {
@@ -49,8 +51,8 @@ function Expertise() {
             <div className="skills-grid">
                 <div className="skill">
                     <FontAwesomeIcon icon={faReact} size="3x"/>
-                    <h3>Full Stack Web Development</h3>
-                    <p>I have built a diverse array of web applications from scratch using modern technologies such as React and Flask. I have a strong proficiency in the SDLC process and frontend + backend development.</p>
+                    <h3>Backend Development & APIs</h3>
+                    <p>Experienced in building scalable backend systems and RESTful APIs using Python, PHP, and JavaScript. Strong expertise in frameworks like Django, Flask, FastAPI, and Symfony for enterprise-grade applications.</p>
                     <div className="flex-chips">
                         <span className="chip-title">Tech stack:</span>
                         {labelsFirst.map((label, index) => (
@@ -61,8 +63,8 @@ function Expertise() {
 
                 <div className="skill">
                     <FontAwesomeIcon icon={faDocker} size="3x"/>
-                    <h3>DevOps & Automation</h3>
-                    <p>Once the application is built, I help clients set up DevOps testing, CI/CD pipelines, and deployment automation to support the successful Go-Live.</p>
+                    <h3>Database & DevOps</h3>
+                    <p>Proficient in designing complex data workflows and database systems with MySQL, PostgreSQL, and NoSQL. Experience with containerization using Docker, cloud infrastructure (AWS), and CI/CD automation.</p>
                     <div className="flex-chips">
                         <span className="chip-title">Tech stack:</span>
                         {labelsSecond.map((label, index) => (
@@ -73,8 +75,8 @@ function Expertise() {
 
                 <div className="skill">
                     <FontAwesomeIcon icon={faPython} size="3x"/>
-                    <h3>GenAI & LLM</h3>
-                    <p>Stay relevant in the market by leveraging the latest AI models in your projects. I have professional experience building enterprise grade GenAI-enabled solutions to empower intelligent decision making.</p>
+                    <h3>Data Engineering & Research</h3>
+                    <p>Research background in network optimization and multimedia streaming systems. Experience with data analysis using Pandas, NumPy, machine learning with TensorFlow and Scikit-learn, and performance analysis of distributed systems.</p>
                     <div className="flex-chips">
                         <span className="chip-title">Tech stack:</span>
                         {labelsThird.map((label, index) => (

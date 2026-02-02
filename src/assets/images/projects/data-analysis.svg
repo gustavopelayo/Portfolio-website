@@ -1,0 +1,35 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="dataGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f093fb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5576c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#dataGradient)"/>
+  
+  <!-- Chart container -->
+  <rect x="60" y="80" width="280" height="160" fill="white" rx="8" opacity="0.95"/>
+  
+  <!-- Bar chart -->
+  <rect x="80" y="180" width="25" height="40" fill="#667eea"/>
+  <rect x="120" y="160" width="25" height="60" fill="#764ba2"/>
+  <rect x="160" y="140" width="25" height="80" fill="#f093fb"/>
+  <rect x="200" y="120" width="25" height="100" fill="#f5576c"/>
+  <rect x="240" y="100" width="25" height="120" fill="#4facfe"/>
+  <rect x="280" y="130" width="25" height="90" fill="#00f2fe"/>
+  
+  <!-- Axis lines -->
+  <line x1="70" y1="90" x2="70" y2="230" stroke="#666" stroke-width="2"/>
+  <line x1="70" y1="230" x2="320" y2="230" stroke="#666" stroke-width="2"/>
+  
+  <!-- Data points line chart overlay -->
+  <polyline points="80,200 120,180 160,160 200,140 240,120 280,150" 
+            stroke="#ff6b6b" stroke-width="3" fill="none" stroke-dasharray="5,5"/>
+  
+  <!-- Legend dots -->
+  <circle cx="90" cy="110" r="4" fill="#667eea"/>
+  <circle cx="90" cy="125" r="4" fill="#ff6b6b"/>
+  
+  <text x="200" y="270" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="white" text-anchor="middle">Data Analysis</text>
+  <text x="200" y="290" font-family="Arial, sans-serif" font-size="14" fill="white" text-anchor="middle" opacity="0.8">Analytics &amp; Visualization Tools</text>
+</svg>

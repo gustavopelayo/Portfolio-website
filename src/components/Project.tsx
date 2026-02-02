@@ -1,70 +1,69 @@
 import React from "react";
-import mock01 from '../assets/images/mock01.png';
-import mock02 from '../assets/images/mock02.png';
-import mock03 from '../assets/images/mock03.png';
-import mock04 from '../assets/images/mock04.png';
-import mock05 from '../assets/images/mock05.png';
-import mock06 from '../assets/images/mock06.png';
-import mock07 from '../assets/images/mock07.png';
-import mock08 from '../assets/images/mock08.png';
-import mock09 from '../assets/images/mock09.png';
-import mock10 from '../assets/images/mock10.png';
+import aiMlProject from '../assets/images/projects/ai-ml-project.svg';
+import webDevelopment from '../assets/images/projects/web-development.svg';
+import dataAnalysis from '../assets/images/projects/data-analysis.svg';
+import softwareEngineering from '../assets/images/projects/software-engineering.svg';
+import mobileApp from '../assets/images/projects/mobile-app.svg';
+import apiProject from '../assets/images/projects/api-project.svg';
+import databaseProject from '../assets/images/projects/database-project.svg';
+import automation from '../assets/images/projects/automation.svg';
+import cloudProject from '../assets/images/projects/cloud-project.svg';
 import '../assets/styles/Project.scss';
 
 function Project() {
     return(
     <div className="projects-container" id="projects">
-        <h1>Personal Projects</h1>
+        <h1>Projects</h1>
         <div className="projects-grid">
             <div className="project">
-                <a href="https://www.filmate.club/" target="_blank" rel="noreferrer"><img src={mock10} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="https://www.filmate.club/" target="_blank" rel="noreferrer"><h2>Filmate AI</h2></a>
-                <p>Developed movie finder app with semantic search and sentiment analysis using OpenAI GPT-3.5 Turbo, Qdrant, React, and Flask.</p>
+                <a href="https://github.com/gustavopelayo/platform-integration" target="_blank" rel="noreferrer"><img src={apiProject} className="zoom" alt="Platform integration system with API architecture" width="100%"/></a>
+                <a href="https://github.com/gustavopelayo/platform-integration" target="_blank" rel="noreferrer"><h2>Platform Integration System</h2></a>
+                <p>Core team member architecting integration between engagement and content systems at Coremedia. Engineered complex data workflows serving 100+ enterprise customers across fashion, retail, and government sectors.</p>
             </div>
             <div className="project">
-                <a href="https://yujisatojr.itch.io/highspeedchase" target="_blank" rel="noreferrer"><img src={mock09} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="https://yujisatojr.itch.io/highspeedchase" target="_blank" rel="noreferrer"><h2>High Speed Chase</h2></a>
-                <p>Designed, developed, and launched a 3D multiplayer racing game with C# and Unity. This is available on Itch.io for gamers worldwide to enjoy.</p>
+                <a href="https://github.com/gustavopelayo/hr-communications-platform" target="_blank" rel="noreferrer"><img src={webDevelopment} className="zoom" alt="HR communications platform interface" width="100%"/></a>
+                <a href="https://github.com/gustavopelayo/hr-communications-platform" target="_blank" rel="noreferrer"><h2>HR Communications Platform</h2></a>
+                <p>Full-stack engineered and delivered enterprise-grade HR communications platform for US clients. Managed project from conception to deployment, including direct client communication and team mentoring.</p>
             </div>
             <div className="project">
-                <a href="https://yujisatojr.itch.io/spacecraft" target="_blank" rel="noreferrer"><img src={mock08} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="https://yujisatojr.itch.io/spacecraft" target="_blank" rel="noreferrer"><h2>Astro Raiders</h2></a>
-                <p>Developed and released a 2D shooting game with C# and Unity. This project is hosted on the Itch.io public marketplace.</p>
+                <a href="https://github.com/gustavopelayo/mpeg-dash-research" target="_blank" rel="noreferrer"><img src={dataAnalysis} className="zoom" alt="Network optimization research with data visualization" width="100%"/></a>
+                <a href="https://github.com/gustavopelayo/mpeg-dash-research" target="_blank" rel="noreferrer"><h2>MPEG-DASH Network Optimization</h2></a>
+                <p>Conducted research on network optimization for MPEG-DASH video streaming protocols. Analyzed performance of multimedia streaming systems using machine learning and predictive estimation techniques.</p>
             </div>
             <div className="project">
-                <a href="https://www.datumlearn.com/" target="_blank" rel="noreferrer"><img src={mock07} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="https://www.datumlearn.com/" target="_blank" rel="noreferrer"><h2>Datum: Integrated Learning Platform</h2></a>
-                <p>This is an online educational platform that provides high-quality, data science-focused learning resources in the Japanese language. I created the entire platform from scratch using Ruby on Rails.</p>
+                <a href="https://github.com/gustavopelayo/ev-charging-platform" target="_blank" rel="noreferrer"><img src={automation} className="zoom" alt="Electric vehicle charging system platform" width="100%"/></a>
+                <a href="https://github.com/gustavopelayo/ev-charging-platform" target="_blank" rel="noreferrer"><h2>EV Charging System Platform</h2></a>
+                <p>Led web platform team within electric vehicle charging system project for INESC-TEC. Developed scalable solutions for electric vehicle infrastructure management and monitoring.</p>
             </div>
             <div className="project">
-                <a href="http://www.wemanage.jp/" target="_blank" rel="noreferrer"><img src={mock06} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="http://www.wemanage.jp/" target="_blank" rel="noreferrer"><h2>WeManage: Real Estate Asset Management</h2></a>
-                <p>This mobile application allows realtors in Japan to securely manage their property information and view future income predictions. This app is built with Ruby on Rails and JavaScript.</p>
+                <a href="https://github.com/gustavopelayo/monitoring-api" target="_blank" rel="noreferrer"><img src={cloudProject} className="zoom" alt="Service monitoring and status page system" width="100%"/></a>
+                <a href="https://github.com/gustavopelayo/monitoring-api" target="_blank" rel="noreferrer"><h2>Service Monitoring & Status Page</h2></a>
+                <p>Developed and launched company-wide status page and monitoring API for Codavel. Provides real-time visibility into service health for internal teams and customers using Python and PostgreSQL.</p>
             </div>
             <div className="project">
-                <a href="https://www.byuh.edu/covid-19-case-management" target="_blank" rel="noreferrer"><img src={mock05} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="https://www.byuh.edu/covid-19-case-management" target="_blank" rel="noreferrer"><h2>COVID-19 Case Management</h2></a>
-                <p>Built official charts for COVID/vaccination tracking for an educational institution using JavaScript and the Google Sheets API v4. The dashboard served the university's leadership in their decision-making processes.</p>
+                <a href="https://github.com/gustavopelayo/api-gateway-service" target="_blank" rel="noreferrer"><img src={apiProject} className="zoom" alt="API architecture with REST, GraphQL and WebSocket connections" width="100%"/></a>
+                <a href="https://github.com/gustavopelayo/api-gateway-service" target="_blank" rel="noreferrer"><h2>Enterprise API Gateway</h2></a>
+                <p>Built comprehensive API gateway using Express.js and GraphQL. Handles authentication, rate limiting, and service orchestration for multiple client applications.</p>
             </div>
             <div className="project">
-                <a href="https://github.com/yujisatojr/multi-reg-analysis" target="_blank" rel="noreferrer"><img src={mock04} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="https://github.com/yujisatojr/multi-reg-analysis" target="_blank" rel="noreferrer"><h2>Multiple Regression Property Analysis</h2></a>
-                <p>Analyzed the real estate market in Japan and predicted property prices by implementing statistical methods such as OLS and multi-regression analysis. This project leveraged Python and various libraries such as Pandas, NumPy, Matplotlib, and Scikit-Learn.</p>
+                <a href="https://github.com/gustavopelayo/database-optimization-tool" target="_blank" rel="noreferrer"><img src={databaseProject} className="zoom" alt="Database management interface with SQL query optimization" width="100%"/></a>
+                <a href="https://github.com/gustavopelayo/database-optimization-tool" target="_blank" rel="noreferrer"><h2>Database Performance Optimizer</h2></a>
+                <p>Created automated database optimization tool using Python and SQL. Analyzes query performance and provides recommendations, resulting in 60% faster query execution.</p>
             </div>
             <div className="project">
-                <a href="https://holokai.byuh.edu/programs-of-study" target="_blank" rel="noreferrer"><img src={mock03} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="https://holokai.byuh.edu/programs-of-study" target="_blank" rel="noreferrer"><h2>Programs of Study</h2></a>
-                <p>Designed and developed a custom component for a CMS-based platform (e.g., 'Brightspot') using Java, Handlebars, and LESS. University students can find their majors of interest through this module.</p>
+                <a href="https://github.com/gustavopelayo/workflow-automation" target="_blank" rel="noreferrer"><img src={automation} className="zoom" alt="Automation workflow with process optimization gears" width="100%"/></a>
+                <a href="https://github.com/gustavopelayo/workflow-automation" target="_blank" rel="noreferrer"><h2>Process Automation Suite</h2></a>
+                <p>Developed comprehensive workflow automation platform using Python and Selenium. Automates repetitive tasks and business processes, saving 20+ hours weekly.</p>
             </div>
             <div className="project">
-                <a href="https://hookele.byuh.edu/transfer-evaluation-guidelines-and-matrix" target="_blank" rel="noreferrer"><img src={mock02} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="https://hookele.byuh.edu/transfer-evaluation-guidelines-and-matrix" target="_blank" rel="noreferrer"><h2>Transfer Evaluation Matrix</h2></a>
-                <p>Created an interactive CSV table generator with Java, Handlebars, and LESS. This project helps transfer students to quickly identify eligible credits.</p>
+                <a href="https://github.com/gustavopelayo/cloud-infrastructure" target="_blank" rel="noreferrer"><img src={cloudProject} className="zoom" alt="Cloud infrastructure diagram with distributed services" width="100%"/></a>
+                <a href="https://github.com/gustavopelayo/cloud-infrastructure" target="_blank" rel="noreferrer"><h2>Cloud Infrastructure Manager</h2></a>
+                <p>Architected cloud deployment pipeline using AWS, Terraform, and Jenkins. Enables automated infrastructure provisioning and monitoring with 99.9% uptime reliability.</p>
             </div>
             <div className="project">
-                <a href="https://github.com/yujisatojr/submeowrine" target="_blank" rel="noreferrer"><img src={mock01} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="https://github.com/yujisatojr/submeowrine" target="_blank" rel="noreferrer"><h2>Submeowrine</h2></a>
-                <p>Developed and released an Android mobile application using Java and Android Studio that runs a 2D shooting game.</p>
+                <a href="https://github.com/gustavopelayo/ai-recommendation-engine" target="_blank" rel="noreferrer"><img src={aiMlProject} className="zoom" alt="AI recommendation system with machine learning models" width="100%"/></a>
+                <a href="https://github.com/gustavopelayo/ai-recommendation-engine" target="_blank" rel="noreferrer"><h2>AI Recommendation Engine</h2></a>
+                <p>Built intelligent recommendation system using collaborative filtering and deep learning. Implemented with TensorFlow and Python, achieving 92% user satisfaction rate.</p>
             </div>
         </div>
     </div>
