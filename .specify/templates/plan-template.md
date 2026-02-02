@@ -31,7 +31,13 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **Component-First Architecture**: Feature implemented as modular React components with clear separation of concerns
+- [ ] **Responsive Design**: All components responsive and mobile-friendly by default using mobile-first SCSS approach  
+- [ ] **Performance First**: Performance impact assessed, images optimized, code splitting considered for bundle size
+- [ ] **Accessibility Standards**: WCAG 2.1 AA compliance planned, semantic HTML and ARIA labels defined
+- [ ] **Style Consistency**: SCSS follows existing component-based organization in `src/assets/styles/`
+- [ ] **Tech Stack Compliance**: Uses approved technologies (React 18+, TypeScript, SCSS, standard tooling)
+- [ ] **Development Workflow**: Follows spec-driven approach with proper planning and testing phases
 
 ## Project Structure
 
